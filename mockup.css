@@ -1,0 +1,39 @@
+body {
+    background-image: url('./src/assets/background.jpg');
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+   
+}
+
+.search {
+    text-align: center;
+}
+main{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+button {
+    cursor: pointer;
+    margin-left: 25px;
+}
+
+ li{
+    margin-bottom: 10px;
+}
+.results {
+    width: 40%;
+    height: 300px;
+    border: 1px solid white;
+    
+}
+.playlist {
+    width: 40%;
+}
+
+h1, h2, ul {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

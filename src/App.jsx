@@ -1,17 +1,23 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
+import SearchBar from './SearchBar.jsx'
+import SearchResults from './SearchResults.jsx'
+import Playlist from './Playlist.jsx'
 
-function App() {
-  
+export default function App() {
+  const [searchTerm, setSearchTerm] = useState('')
+  function handleSearchChange(event) {
+    setSearchTerm(event.target.value)
+  }
 
   return (
     <>
-      <h1>Welcome to Jamming</h1>
+      <h1>Welcome to Jammmming</h1>
+      <SearchBar/>
+      <SearchResults/>
+      <Playlist/>
     </>
   )
 }
 
-export default App
+
