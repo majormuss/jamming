@@ -9,10 +9,14 @@ body {
     min-height: 100vh;
    
 }
-@keyframes shift {
-  0%   { background-position: 0% 50%; }
-  50%  { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+body {
+    min-height: 100vh;
+    background-image: url('./assets/pexelsbackground.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
 }
 .search {
     text-align: center;
@@ -29,6 +33,7 @@ main{
     display: flex;
     flex-direction: row;
     justify-content: space-around;
+    background-color: rgba(0, 0, 0, .7);
 }
 .searchbar input {
   width: 50rem;
@@ -55,6 +60,7 @@ button {
     min-height: 300px;
     border: 1px solid white;
     padding: 50px;
+    background-color: rgba(0, 0, 0, .6);
 
     
 }
