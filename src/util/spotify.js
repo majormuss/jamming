@@ -14,7 +14,7 @@
 // ##################################################################
 
 const clientId = '69457ff66b46441e838a809bd6a7b1a2';
-const redirectUri = 'http://127.0.0.1:5173/';
+const redirectUri = window.location.origin + '/';
 const scopes = 'playlist-modify-public playlist-modify-private playlist-read-private';
 
 let accessToken = null;
