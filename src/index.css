@@ -1,39 +1,102 @@
 body {
-    background-image: url('./assets/background.jpg');
-    background-size: cover;
+    
+    min-height: 100vh;
+ background: linear-gradient(-45deg, #0f0f14, #1a1a2e, #16213e, #0f0f14);
+  background-size: 400% 400%;
+  animation: shift 30s ease infinite;
     display: flex;
     flex-direction: column;
+    min-height: 100vh;
    
 }
-
+@keyframes shift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
 .search {
     text-align: center;
+    margin-bottom: 50px;
+    align-items: center;
+}
+
+.searchbar {
+    margin-bottom: 5rem;
+    display: flex;
+    justify-content: center;
 }
 main{
     display: flex;
     flex-direction: row;
     justify-content: space-around;
 }
+.searchbar input {
+  width: 50rem;
+  height: 2rem;
+  padding: 0.5rem;
+  font-size: 1rem;
+  
+}
 
+.searchButton {
+    align-items: center;
+}
 button {
     cursor: pointer;
     margin-left: 25px;
 }
 
  li{
-    margin-bottom: 10px;
+    margin-bottom: 2rem;
+    border: 1px groove rgba(115, 115, 115, 0.5);
 }
 .results {
     width: 40%;
-    height: 300px;
+    min-height: 300px;
     border: 1px solid white;
+    padding: 50px;
+
     
 }
 .playlist {
     width: 40%;
+    border: 1px solid white;
+    padding: 50px;
+    min-height: 300px;
 }
 
 h1, h2, ul {
     color: white;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1{
+    font-size: 4rem;
+    text-align: center;
+    margin: 5rem;
+}
+button {
+  transition: background-color 0.2s, transform 0.2s;
+  font-size: 1rem;
+ 
+}
+
+button:hover {
+  background-color: #00f957;
+  color: white;
+  transform: scale(1.05);
+}
+
+li:hover {
+    color: #00f957;
+}
+.saveButton {
+    background-color: #00f957;
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+.playlistInput {
+    font-size: 1rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
 }

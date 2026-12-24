@@ -1,8 +1,14 @@
 export default function Track(props){
-
+function handleAdd(event) {
+    props.addButton(props.track)
+}
+function handleRemove(even){
+    props.removeButton(props.track)
+}
     return (<>
             
-<li>Song 1<button>+</button></li>
+<li>{props.track.trackName} {props.track.artist} {props.track.album} { props.isRemoval?
+ <button onClick={handleRemove}>-</button>: <button onClick={handleAdd}>+</button>}</li>
 
 
             
